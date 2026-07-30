@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fuente Lato con @font-face</title>
+    <style>
+        /* Importamos Lato desde Google Fonts con @font-face */
+        @import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap');
+
+        @font-face {
+            font-family: 'Lato';
+            src: url('https://fonts.googleapis.com/css2?family=Lato&display=swap');
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Aplicamos Lato a TODO el documento */
+        body {
+            font-family: 'Lato', sans-serif;
+            background: #f9f9f9;
+            color: #333;
+            padding: 40px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            font-family: 'Lato', sans-serif;
+            font-weight: 700;
+            font-size: 2em;
+            margin-bottom: 0.5em;
+            color: #222;
+        }
+
+        h2 {
+            font-family: 'Lato', sans-serif;
+            font-weight: 300;
+            font-size: 1.4em;
+            margin-bottom: 1em;
+            color: #555;
+        }
+
+        p {
+            font-family: 'Lato', sans-serif;
+            font-weight: 400;
+            font-size: 1em;
+            margin-bottom: 1em;
+            max-width: 600px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Fuente Lato aplicada al documento</h1>
+    <h2>Importada con @font-face desde Google Fonts</h2>
+    <p>
+        Este párrafo utiliza la fuente Lato con peso normal (400). La fuente Lato es una
+        tipografía sans-serif moderna diseñada por Łukasz Dziedzic. Es ideal para textos
+        de lectura por su claridad y legibilidad en pantalla.
+    </p>
+    <p>
+        Gracias a la regla <strong>@font-face</strong>, podemos utilizar fuentes personalizadas
+        en nuestras páginas web sin necesidad de que el usuario las tenga instaladas en su equipo.
+    </p>
+</body>
+</html>

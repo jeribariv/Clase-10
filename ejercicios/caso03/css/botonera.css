@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #CD5C5C;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  width: 187px;
+  list-style-type: none;
+}
+
+.boton {
+  float: left;
+  width: 187px;
+  height: 32px;
+  background-color: blueviolet;
+  border-radius: 10px;
+  margin: 8px;
+  text-align: center;
+  padding-top: 15px;
+  color: white;
+  text-decoration: none;
+}
+
+.boton:hover {
+  background-color: #aa7ed4;
+  color: black;
+}
+
+/*
+Para usar imágenes de fondo en vez de color plano:
+.boton { background-image: url("../img/sinActivar.png"); }
+.boton:hover { background-image: url("../img/activado.png"); }
+*/

@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  gap: 0;
+  padding: 20px;
+  background: #f7f7f7;
+}
+
+#div1, #div2, #div3 {
+  margin: 18px;
+  padding: 8px;
+  width: 240px;
+  height: 300px;
+  border: 3px solid blue;
+}
+
+/* div1: recorte con puntos suspensivos (ellipsis), solo funciona bien en una línea,
+   pero se aplica según lo solicitado */
+#div1 {
+  line-height: 1.05em; /* 5% superior a lo normal */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#div1 span {
+  font-size: 18px;
+  text-shadow: 3px 3px 0 red;
+}
+
+/* div2: recorte limpio sin puntos suspensivos */
+#div2 {
+  line-height: 1.10em; /* 10% superior a lo normal */
+  overflow: hidden;
+  text-overflow: clip;
+}
+
+#div2 span {
+  font-size: 18px;
+  text-shadow: -3px 3px 0 blue;
+}
+
+/* div3: texto justificado, color marrón, efecto vapor verde */
+#div3 {
+  text-align: justify;
+  color: #8B4513;
+  line-height: 1.20em; /* 20% superior a lo normal */
+  overflow: hidden;
+}
+
+#div3 span {
+  font-size: 18px;
+  text-shadow: 0 0 8px green, 0 0 15px green;
+}

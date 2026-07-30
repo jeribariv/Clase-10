@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+nav {
+  display: inline-block;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+nav a {
+  display: inline-block;
+  background-color: #17a2b8;
+  color: #fff;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 14px;
+  padding: 18px 25px;
+  border-right: 1px solid rgba(255,255,255,0.3);
+}
+
+nav a:last-child {
+  border-right: none;
+}
+
+nav a:hover {
+  background-color: #128a9c;
+}
